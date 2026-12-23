@@ -1,0 +1,11 @@
+<!-- Project 2：扫码图标（四个角 + 中间一条扫描线） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:tint="#000000"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M3,3h6v2H5v4H3V3zM15,3h6v6h-2V5h-4V3zM3,15h2v4h4v2H3V15zM19,15h2v6h-6v-2h4V15zM3,11h18v2H3V11z" />
+</vector>

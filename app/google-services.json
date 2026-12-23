@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809003769739",
+    "project_id": "daunpay-6c49b",
+    "storage_bucket": "daunpay-6c49b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809003769739:android:a000a746d9a79876bd998e",
+        "android_client_info": {
+          "package_name": "com.example.a214091_norizal_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCYRYb90BfoZZ8-J9ZO6PsxGz2ZB5gRts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
